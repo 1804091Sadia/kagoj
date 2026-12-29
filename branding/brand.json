@@ -1,0 +1,154 @@
+{
+  "dir": "F:/Project/Kagoj",
+  "slug": "kagoj",
+  "name_en": "Kagoj",
+  "name_bn": "কাগজ",
+  "package": "com.sadianova.kagoj",
+  "description": "Kagoj (কাগজ) — your personal document assistant. Add circulars, bills, certificates and contracts; get deadlines, fees, required papers and plain-language explanations in Bangla or English, privately on your device.",
+  "share_label_en": "Add to Kagoj",
+  "share_label_bn": "কাগজ-এ যোগ করুন",
+  "share_mimes": [
+    "text/plain",
+    "image/*",
+    "application/pdf"
+  ],
+  "permissions": [
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.SCHEDULE_EXACT_ALARM"
+  ],
+  "functions": [
+    "ai.ts"
+  ],
+  "deps": {
+    "@capacitor/local-notifications": "^9.0.1",
+    "pdfjs-dist": "^6.5.438",
+    "tesseract.js": "^7.0.0",
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "bg_light": "#F5F6FB",
+  "bg_dark": "#0D111D",
+  "brand": "#3557D6",
+  "brand_dark": "#22389A",
+  "brand_light": "#5578F2",
+  "gradient": [
+    "#5578F2",
+    "#22389A"
+  ],
+  "theme_color": "#3557D6",
+  "light": {
+    "bg": "#F5F6FB",
+    "surface": "#FFFFFF",
+    "surface-2": "#EEF1F8",
+    "border": "#DCE1EE",
+    "text": "#131A2E",
+    "muted": "#576079",
+    "faint": "#8A92A7",
+    "brand": "#3557D6",
+    "brand-strong": "#2541B8",
+    "brand-soft": "#E6ECFD",
+    "on-brand": "#FFFFFF",
+    "ok": "#0E8A5F",
+    "ok-soft": "#E3F4EC",
+    "warn": "#B45F06",
+    "warn-soft": "#FFF2E0",
+    "warn-border": "#F2D2A9",
+    "danger": "#C62833",
+    "danger-soft": "#FDECEE",
+    "accent": "#C77C00",
+    "accent-soft": "#FFF5DC",
+    "mark": "rgba(229, 148, 0, 0.22)"
+  },
+  "dark": {
+    "bg": "#0D111D",
+    "surface": "#141A2B",
+    "surface-2": "#1B2236",
+    "border": "#283149",
+    "text": "#E5E9F4",
+    "muted": "#A2ABC2",
+    "faint": "#6F7891",
+    "brand": "#7D9BFF",
+    "brand-strong": "#A4B9FF",
+    "brand-soft": "#1C2547",
+    "on-brand": "#0B1020",
+    "ok": "#3CCB92",
+    "ok-soft": "#10291F",
+    "warn": "#FFAE5C",
+    "warn-soft": "#2C1F10",
+    "warn-border": "#5A3B19",
+    "danger": "#FF6B75",
+    "danger-soft": "#2D1517",
+    "accent": "#FFC24D",
+    "accent-soft": "#2B2310",
+    "mark": "rgba(255, 194, 77, 0.22)"
+  },
+  "logo": [
+    {
+      "d": "M16 6h22l14 14v32a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4z",
+      "web": "gradient",
+      "icon": "#FFFFFF",
+      "splash": "#3557D6"
+    },
+    {
+      "d": "M38 6v10a4 4 0 0 0 4 4h10z",
+      "web": "#A9BCFF",
+      "icon": "#C9D5FF",
+      "splash": "#8FA6F5",
+      "mono": false
+    },
+    {
+      "d": "M20 28h22a2 2 0 0 1 0 4H20a2 2 0 0 1 0-4z",
+      "web": "#FFFFFF",
+      "icon": "#3557D6",
+      "splash": "#FFFFFF",
+      "mono": false
+    },
+    {
+      "d": "M20 37h14a2 2 0 0 1 0 4H20a2 2 0 0 1 0-4z",
+      "web": "#FFFFFF",
+      "icon": "#3557D6",
+      "splash": "#FFFFFF",
+      "mono": false
+    },
+    {
+      "d": "M46 36a12 12 0 1 1 0 24a12 12 0 1 1 0-24z",
+      "web": "#F4A100",
+      "icon": "#FFB020",
+      "splash": "#F4A100"
+    },
+    {
+      "d": "M44.6 41h2.8v6.3l4.4 2.6-1.4 2.4-5.8-3.4z",
+      "web": "#FFFFFF",
+      "icon": "#FFFFFF",
+      "splash": "#FFFFFF",
+      "mono": false
+    }
+  ],
+  "og": {
+    "title": "কাগজ",
+    "subtitle": "Kagoj",
+    "lines": [
+      "আপনার কাগজপত্র, সহজ ভাষায়",
+      "Deadlines · fees · required papers · Q&amp;A"
+    ],
+    "pills": [
+      "শেষ তারিখ মনে করিয়ে দেবে",
+      "Private · Free"
+    ]
+  },
+  "topics": [
+    "document-assistant",
+    "bangladesh",
+    "bangla",
+    "ocr",
+    "pdf",
+    "deadlines",
+    "reminders",
+    "privacy",
+    "pwa",
+    "capacitor",
+    "android",
+    "react",
+    "typescript",
+    "nlp"
+  ]
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Kagoj · Your documents, made simple</title>
+    <meta name="description" content="Kagoj (কাগজ) reads your circulars, bills, certificates and contracts on your device and shows deadlines, fees, required papers and hard words explained — in Bangla and English." />
+    <meta name="theme-color" content="#F5F6FB" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Kagoj" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kagoj (কাগজ) — your documents, made simple" />
+    <meta property="og:description" content="Add a PDF or photo of any official paper. See deadlines, fees and required documents, get reminders, and ask questions — free and private." />
+    <meta property="og:image" content="/icons/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        var th = JSON.parse(localStorage.getItem('kagoj.theme') || 'null');
+        if (th === 'light' || th === 'dark') document.documentElement.dataset.theme = th;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Kagoj needs JavaScript. / কাগজ চালাতে জাভাস্ক্রিপ্ট প্রয়োজন।</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

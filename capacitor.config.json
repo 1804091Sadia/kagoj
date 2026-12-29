@@ -1,0 +1,18 @@
+{
+  "appId": "com.sadianova.kagoj",
+  "appName": "Kagoj",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#F5F6FB"
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover"
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_notify",
+      "iconColor": "#3557D6"
+    }
+  }
+}

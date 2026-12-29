@@ -10,7 +10,7 @@ Add a job circular, admission notice, bill, certificate or agreement (PDF, photo
 Kagoj finds the **deadlines, fees and required papers**, explains **hard official words** in plain
 Bangla or English, **reminds you** before the last date, and answers questions across all your documents.
 
-[**Open the web app**](https://kagoj.vercel.app) ·
+[**Open the web app**](https://kagoj-bd.vercel.app) ·
 [**Download for Android (APK)**](https://github.com/1804091Sadia/kagoj/releases/latest/download/Kagoj.apk) ·
 [Report an issue](https://github.com/1804091Sadia/kagoj/issues)
 
